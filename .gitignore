@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Windows image thumbnails
+Thumbs.db
+Desktop.ini
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project Specific
+dataset/raw/
+dataset/train/
+dataset/val/
+dataset/test/
+logs/
+
+# Uploaded files during testing
+webapp/static/uploads/
+
+# (Optional: If models exceed 100MB, uncomment these, but MobileNetV2 is ~15MB so it's fine)
+# models/*.keras
